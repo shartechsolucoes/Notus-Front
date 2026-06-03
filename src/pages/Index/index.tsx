@@ -131,10 +131,6 @@ export function Index() {
                 image="https://www.moveisdevalor.com.br/assets/logo-moveis-de-valor.png"
             />
 
-            <div className="section">
-                <Banner size="top" />
-            </div>
-
             <div className="section emphasis pt-0 p-50">
                 <div className="container">
                     <div className="emphasis-grid">
