@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# bloquear áreas técnicas
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+
+# evitar indexação de URLs com parâmetros
+Disallow: /*?*
+
+Sitemap: https://www.moveisdevalor.com.br/sitemap.xml
+Sitemap: https://www.moveisdevalor.com.br/news-sitemap.xml

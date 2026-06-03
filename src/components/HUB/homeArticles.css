@@ -1,0 +1,203 @@
+/* =========================
+HUB — BBC "More around the BBC" layout
+========================= */
+
+.hub-bbc {
+    display: grid;
+    grid-template-columns: 1fr 2.5fr;
+    gap: 40px;
+    margin-top: 28px;
+    text-align: left;
+}
+
+/* ---- SIDEBAR (esquerda) ---- */
+
+.hub-sidebar {
+    display: flex;
+    flex-direction: column;
+}
+
+.hub-sidebar-title {
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif !important;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #141414;
+    margin: 0 0 14px 0;
+    letter-spacing: -0.005em;
+}
+
+.hub-sidebar-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 16px 0;
+    border-bottom: 1px solid #ececec;
+    color: #141414;
+    text-decoration: none;
+    transition: color .15s ease;
+}
+
+.hub-sidebar-item:first-of-type {
+    padding-top: 4px;
+}
+
+.hub-sidebar-item:last-child {
+    border-bottom: 0;
+}
+
+.hub-avatar {
+    flex: 0 0 56px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.hub-avatar .image-wrapper,
+.hub-avatar figure {
+    width: 100% !important;
+    height: 100% !important;
+    border: none !important;
+    border-radius: 50%;
+    margin: 0;
+}
+
+.hub-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hub-sidebar-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.hub-sidebar-text h5 {
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif !important;
+    font-size: .92rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #141414;
+    margin: 0;
+    letter-spacing: -0.005em;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.hub-sidebar-item:hover h5 {
+    color: var(--color-primary);
+}
+
+/* ---- MAIN (direita) ---- */
+
+.hub-main {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+/* featured */
+
+.hub-featured {
+    display: block;
+    color: #141414;
+    text-decoration: none;
+}
+
+.hub-featured-image {
+    overflow: hidden;
+    margin-bottom: 14px;
+}
+
+.hub-featured-image .image-wrapper {
+    border: none !important;
+    aspect-ratio: 16/10;
+}
+
+.hub-featured-image .image-wrapper img {
+    transition: transform .4s ease;
+}
+
+.hub-featured:hover .hub-featured-image .image-wrapper img {
+    transform: scale(1.03);
+}
+
+.hub-featured-text h3 {
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif !important;
+    font-size: 1.4rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: #141414;
+    margin: 0 0 8px 0;
+    letter-spacing: -0.015em;
+}
+
+.hub-featured-text p {
+    font-family: "Inter", sans-serif !important;
+    font-size: .92rem;
+    line-height: 1.45;
+    color: #6a6a6a;
+    margin: 0 0 8px 0;
+}
+
+.hub-featured:hover .hub-featured-text h3 {
+    color: var(--color-primary);
+}
+
+/* grid 2 colunas (text-only) */
+
+.hub-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 32px;
+    padding-top: 24px;
+    border-top: 1px solid #ececec;
+}
+
+.hub-grid-item {
+    display: block;
+    color: #141414;
+    text-decoration: none;
+}
+
+.hub-grid-item h4 {
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif !important;
+    font-size: 1.05rem;
+    font-weight: 700;
+    line-height: 1.25;
+    color: #141414;
+    margin: 0 0 6px 0;
+    letter-spacing: -0.005em;
+}
+
+.hub-grid-item p {
+    font-family: "Inter", sans-serif !important;
+    font-size: .85rem;
+    line-height: 1.45;
+    color: #6a6a6a;
+    margin: 0 0 6px 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.hub-grid-item:hover h4 {
+    color: var(--color-primary);
+}
+
+/* ---- responsivo ---- */
+
+@media (max-width: 991px) {
+    .hub-bbc {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .hub-grid {
+        grid-template-columns: 1fr;
+    }
+}

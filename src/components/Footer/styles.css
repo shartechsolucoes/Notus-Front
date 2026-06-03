@@ -1,0 +1,121 @@
+/* =========================
+FOOTER — BBC style
+========================= */
+
+.site-footer {
+    background: #fff;
+    color: #141414;
+    border-top: 1px solid #ececec;
+    padding: 40px 0 32px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 3.5fr 1.5fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/* ---- brand ---- */
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.footer-explore {
+    font-family: "Inter", "Helvetica Neue", Arial, sans-serif !important;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #141414;
+    margin: 0;
+    letter-spacing: -0.01em;
+}
+
+.footer-social {
+    display: flex;
+    gap: 18px;
+    font-size: 1.15rem;
+}
+
+.footer-social a {
+    color: #6a6a6a;
+    text-decoration: none;
+    transition: color .15s ease;
+}
+
+.footer-social a:hover {
+    color: #141414;
+}
+
+/* ---- nav (multi-row links) ---- */
+
+.footer-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.footer-nav-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px 24px;
+}
+
+.footer-nav a {
+    font-family: "Inter", sans-serif;
+    font-size: .88rem;
+    font-weight: 500;
+    color: #141414;
+    text-decoration: none;
+    transition: color .15s ease;
+}
+
+.footer-nav-secondary a {
+    color: #6a6a6a;
+    font-weight: 400;
+}
+
+.footer-nav a:hover {
+    color: var(--color-primary);
+}
+
+/* ---- copyright ---- */
+
+.footer-copy {
+    text-align: right;
+}
+
+.footer-copy p {
+    font-family: "Inter", sans-serif !important;
+    font-size: .78rem;
+    color: #888;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* ---- responsive ---- */
+
+@media (max-width: 991px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .footer-nav-row {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-copy {
+        text-align: left;
+        padding-top: 16px;
+        border-top: 1px solid #ececec;
+    }
+}
+
+@media (max-width: 575px) {
+    .footer-nav-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
